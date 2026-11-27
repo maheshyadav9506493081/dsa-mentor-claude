@@ -5,3 +5,4 @@ Codes: PM pattern miss, WP wrong pattern, ST DP/recursion state, EC edge case, O
 
 | Date | Problem | Pattern | Code | What happened | Root cause | Rule to remember |
 |---|---|---|---|---|---|---|
+| 2026-11-26 | Diagnostic Q1: count subarrays with sum K (negatives allowed) | Prefix sum + hashmap | WP | Chose sliding window | Missed that negatives break window monotonicity | Sum problem with negatives -> prefix sum + hashmap, not a window |

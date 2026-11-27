@@ -48,7 +48,7 @@ Most people "learn" DSA by reading solutions, so they can solve problems they've
 
 **Option A: Claude Code (full version, with progress files)**
 ```bash
-git clone https://github.com/<your-username>/dsa-mentor-claude.git
+git clone https://github.com/maheshyadav9506493081/dsa-mentor-claude.git
 cd dsa-mentor-claude
 claude
 ```

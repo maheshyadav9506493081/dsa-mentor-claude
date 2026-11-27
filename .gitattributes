@@ -1,0 +1,4 @@
+# Keep line endings consistent across Windows / Mac / Linux
+* text=auto eol=lf
+*.cpp text eol=lf
+*.md  text eol=lf

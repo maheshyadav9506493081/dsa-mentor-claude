@@ -6,5 +6,5 @@
 - **Roadmap week:** 1
 - **Daily time budget:** 60 min (weekdays), 90 min (weekends)
 - **Goal:** Solve unseen medium-hard / hard problems independently; pass senior-level DSA interviews
-- **Start date:** YYYY-MM-DD
-- **Daily streak:** 0
+- **Start date:** 2026-11-26 (3-month course, ends about 2027-02-25)
+- **Daily streak:** 2
