@@ -1,0 +1,15 @@
+# build outputs
+*.out
+*.exe
+*.o
+a.out
+stress
+build/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# local Claude settings
+.claude/settings.local.json
